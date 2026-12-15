@@ -8,7 +8,7 @@ spec:
   chart:
     spec:
       chart: victoria-logs-single
-      version: 0.13.14
+      version: 0.13.15
       sourceRef:
         # reuses the repo from the victoria-metrics dir (same namespace)
         kind: HelmRepository
