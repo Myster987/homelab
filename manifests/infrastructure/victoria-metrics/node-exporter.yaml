@@ -18,7 +18,6 @@ spec:
       enabled: false
     service:
       annotations:
-        prometheus.io/scrape: "true"
         prometheus.io/port: "9100"
     resources:
       requests:
