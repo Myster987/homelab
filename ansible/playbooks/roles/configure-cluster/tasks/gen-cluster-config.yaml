@@ -5,11 +5,14 @@
       talosctl gen config
       {{ cluster_name }} https://{{ control_plane_ip }}:6443
       --output-dir {{ config_directory }}
+      --talos-version v1.13
       --config-patch @{{ talos_directory }}/patches/allow-controlplane-workloads.yaml
       --config-patch @{{ talos_directory }}/patches/allow-unpacked-layers.yaml
       --config-patch @{{ talos_directory }}/patches/resolve-member-names.yaml
       --config-patch @{{ talos_directory }}/patches/correct-installation-disk.yaml
       --config-patch @{{ talos_directory }}/patches/disable-kube-proxy.yaml
+      --config-patch @{{ talos_directory }}/patches/image-garbage-collection.yaml
+      --config-patch @{{ talos_directory }}/patches/filesystem-trim.yaml
   changed_when: true
   register: install_output
   tags:

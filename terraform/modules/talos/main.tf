@@ -35,6 +35,7 @@ resource "proxmox_vm_qemu" "talos-vm" {
         disk {
           size    = var.disk_size
           storage = local.storage
+          discard = true
         }
       }
     }

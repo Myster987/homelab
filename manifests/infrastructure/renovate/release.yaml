@@ -8,7 +8,7 @@ spec:
   chart:
     spec:
       chart: renovate
-      version: "<48.0.0"
+      version: "47.50.1"
       sourceRef:
         kind: HelmRepository
         name: renovate
@@ -27,7 +27,10 @@ spec:
           },
           "flux": {
             "managerFilePatterns": ["/^manifests/.+\\.yaml$/"]
-          }
+          },
+          "packageRules": [
+            { "matchPackageNames": ["renovate"], "schedule": ["* 0-5 1 * *"] }
+          ]
         }
       securityContext:
         runAsNonRoot: true

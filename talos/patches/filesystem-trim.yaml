@@ -1,0 +1,4 @@
+# Needs Talos 1.14 or newer
+apiVersion: v1alpha1
+kind: FilesystemTrimConfig
+interval: 24h0m0s
