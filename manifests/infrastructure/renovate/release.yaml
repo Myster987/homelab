@@ -21,7 +21,7 @@ spec:
           "extends": ["config:recommended"],
           "labels": ["renovate", "dependencies"],
           "platform": "github",
-          "repositories": ["Myster987/homelab"],
+          "repositories": ["mikolaj-maciejak/homelab"],
           "kubernetes": {
             "managerFilePatterns": ["/^manifests/.+\\.yaml$/"]
           },

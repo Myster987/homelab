@@ -15,7 +15,7 @@ spec:
     spec:
       initContainers:
         - name: db-migrate
-          image: ghcr.io/myster987/messenger-clone-db:latest
+          image: ghcr.io/mikolaj-maciejak/messenger-clone-db:latest
           env:
             - name: DATABASE_URL
               valueFrom:
@@ -29,7 +29,7 @@ spec:
                   key: DATABASE_TOKEN
       containers:
         - name: messenger-clone-frontend
-          image: ghcr.io/myster987/messenger-clone-frontend:latest
+          image: ghcr.io/mikolaj-maciejak/messenger-clone-frontend:latest
           ports:
             - containerPort: 3000
           env:
